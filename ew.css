@@ -1,0 +1,23 @@
+/* Soft light background and readable body font */
+body {
+  background-color: #f6f8f7;
+  color: #222831;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Heading font and calm teal accent */
+h1, h2, h3, .navbar-brand {
+  font-family: 'Nunito', sans-serif;
+  color: #2c6e63;
+}
+
+/* Matches the soft teal accent on the primary button */
+.btn-primary {
+  background-color: #2c6e63;
+  border-color: #2c6e63;
+}
+
+.btn-primary:hover {
+  background-color: #22564d;
+  border-color: #22564d;
+}
